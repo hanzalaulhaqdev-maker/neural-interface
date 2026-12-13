@@ -5,7 +5,7 @@ A futuristic, AI-themed developer portfolio with an animated neural-network back
 | | |
 |---|---|
 | **Author** | Hanzala ul haq |
-| **Date** | August 2026 |
+| **Date** | December 2026 |
 | **Built with** | PHP, MySQL, Bootstrap 5, jQuery |
 
 ## 1. About the project
